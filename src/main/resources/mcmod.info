@@ -1,0 +1,21 @@
+{
+	"modListVersion": 2,
+	"modList": [{
+		"modid": "${modId}",
+		"name": "${modName}",
+		"description": "Базовая библиотека сборки Axiom Odyssey: общие утилиты, регистрация контента, конфиг и Mixin-фундамент для модов Axiom Odyssey.",
+		"version": "${modVersion}",
+		"mcversion": "${minecraftVersion}",
+		"url": "https://github.com/AxiomOdyssey",
+		"updateUrl": "",
+		"authorList": ["AxiomOdyssey"],
+		"credits": "Совместимость с Java 17+ обеспечивают lwjgl3ify и UniMixins (GTNewHorizons).",
+		"logoFile": "",
+		"screenshots": [],
+		"parent": "",
+		"requiredMods": [],
+		"dependencies": [],
+		"dependants": [],
+		"useDependencyInformation": false
+	}]
+}
