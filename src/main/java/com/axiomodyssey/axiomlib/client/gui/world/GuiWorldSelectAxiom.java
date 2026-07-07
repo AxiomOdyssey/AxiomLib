@@ -15,7 +15,6 @@ import java.util.List;
 import net.minecraft.client.AnvilConverterException;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiButton;
-import net.minecraft.client.gui.GuiCreateWorld;
 import net.minecraft.client.gui.GuiErrorScreen;
 import net.minecraft.client.gui.GuiScreen;
 import net.minecraft.client.gui.GuiSlot;
@@ -533,7 +532,7 @@ public class GuiWorldSelectAxiom extends GuiScreen implements GuiYesNoCallback {
                 requestDelete(this.selected);
                 break;
             case 3:
-                this.mc.displayGuiScreen(new GuiCreateWorld(this));
+                this.mc.displayGuiScreen(new GuiCreateWorldAxiom(this));
                 break;
             case 6:
                 requestRename(this.selected);
@@ -828,8 +827,8 @@ public class GuiWorldSelectAxiom extends GuiScreen implements GuiYesNoCallback {
         net.minecraft.world.storage.WorldInfo info = handler.loadWorldInfo();
         handler.flush();
         if (info != null) {
-            GuiCreateWorld gui = new GuiCreateWorld(this);
-            gui.func_146318_a(info); // recreateFromExistingWorld — заполнить поля из level.dat
+            GuiCreateWorldAxiom gui = new GuiCreateWorldAxiom(this);
+            gui.copyFromWorld(info); // заполнить поля из level.dat
             this.mc.displayGuiScreen(gui);
         }
     }
